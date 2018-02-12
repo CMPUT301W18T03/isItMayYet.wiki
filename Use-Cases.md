@@ -25,15 +25,15 @@
 | **Open Issues** |For testing stuff|
 
 ## Table of Contents
-1. [AddRequesterTask](Use-Cases#AddRequesterTask)
+1. [AddRequestedTask](Use-Cases#AddRequestedTask)
 
 
 
 ***
 
 
-#### AddRequesterTask
-| **Use Case 1** | AddRequesterTask |
+#### AddRequestedTask
+| **Use Case 1** | AddRequestedTask |
 |:--- | :--- |
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
 | **Participating Actors** | User (Requester) |
@@ -46,9 +46,29 @@
 |                | 3. System prompts for a description of the task
 |                | 4. User (Requester) enters a brief description |
 | **Exceptions** | Upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation |
-| **Qualities** |Not yet implemented.|
+| **Qualities** |To be implemented.|
 | **Constraints** | 2. Task name is required |
 |                 | 4. Brief description of the task is required|
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### ViewRequestedTasks
+| **Use Case 1** | ViewRequestedTasks |
+|:--- | :--- |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester views their list of tasks and their current status |
+| **Trigger** | Requester chooses to view their list of tasks | 
+| **Precondition** | 1. User (Requester) has a profile/account for their tasks to be associated with |
+| **Postcondition** | On success, User is presented with a view of their tasks and their status |
+| **Basic Flow** | 1. User chooses to view their requested tasks
+|                | 2. System presents the tasks associated with the User along with the status of each request|
+| **Exceptions** | User will be presented an empty list if they have no pre-existing tasks |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
