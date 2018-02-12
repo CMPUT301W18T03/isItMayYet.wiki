@@ -1,12 +1,4 @@
-## Table of Contents
-1. [TestCase](Use-Cases#testcase)
-
-
-
-***
-
-
-#### TestCase
+#### SampleFormat
 | **Use Case 1** | TestCase |
 |:--- | :--- |
 | **Related User Story** | Project Problem Description, US XX.XX.XX |
@@ -31,3 +23,34 @@
 | **Related Artifacts** |Other related stuff|
 | **Notes** |Copy this for formatting if Use Cases are missing|
 | **Open Issues** |For testing stuff|
+
+## Table of Contents
+1. [AddRequesterTask](Use-Cases#AddRequesterTask)
+
+
+
+***
+
+
+#### AddRequesterTask
+| **Use Case 1** | AddRequesterTask |
+|:--- | :--- |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester adds a task to their list of tasks |
+| **Trigger** | Requester chooses to add a task with their account | 
+| **Precondition** | 1. User (Requester) has a title for the task to be added and a brief description of the task to include |
+| **Postcondition** | On success, task is added with the status of 'requested' to the Requester's set of tasks |
+| **Basic Flow** | 1. System prompts for task name
+|                | 2. User (Requester) enters a name for the task
+|                | 3. System prompts for a description of the task
+|                | 4. User (Requester) enters a brief description |
+| **Exceptions** | Upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation |
+| **Qualities** |Not yet implemented.|
+| **Constraints** | 2. Task name is required |
+|                 | 4. Brief description of the task is required|
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
