@@ -26,3 +26,8 @@
 |                 | 2b. Have no vaccine for ebola |
 |                 | 4a. T'Challa HYPEEEEE
 |                 | 4b. ![From Collider](http://cdn.collider.com/wp-content/uploads/2017/11/black-panther-poster.jpg)|
+| **Includes** |Whatever's included|
+| **Extends** |Whatever it extends|
+| **Related Artifacts** |Other related stuff|
+| **Notes** |Copy this for formatting if Use Cases are missing|
+| **Open Issues** |For testing stuff|
