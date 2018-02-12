@@ -22,4 +22,6 @@
 |                | 4. Step 4 - Profit? |
 | **Exceptions** | Errors RIP |
 | **Qualities** | Current Status of User Case? ie. In Testing, etc. |
-
+| **Constraints** | 2a. Required for basic flow Step 2 - be alive |
+|                 | 2b. Have no vaccine for ebola |
+|                 | 4. ¯\_(ツ)_/¯ |
