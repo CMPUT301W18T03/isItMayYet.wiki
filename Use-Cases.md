@@ -24,4 +24,5 @@
 | **Qualities** | Current Status of User Case? ie. In Testing, etc. |
 | **Constraints** | 2a. Required for basic flow Step 2 - be alive |
 |                 | 2b. Have no vaccine for ebola |
-|                 | 4. ¯\\__(ツ)__/¯ |
+|                 | 4.  T'Challa HYPEEEEEEE
+![From Collider](http://cdn.collider.com/wp-content/uploads/2017/11/black-panther-poster.jpg)|
