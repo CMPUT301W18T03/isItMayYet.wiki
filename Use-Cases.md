@@ -25,8 +25,8 @@
 | **Open Issues** |For testing stuff|
 
 ## Table of Contents
-1. [AddRequestedTask](Use-Cases#AddRequestedTask)
-2. [ViewRequestedTasks](Use-Cases#ViewRequestedTasks)
+1. [AddRequestedTask](Use-Cases#addrequestedtask)
+2. [ViewRequestedTasks](Use-Cases#viewrequestedtasks)
 
 
 
