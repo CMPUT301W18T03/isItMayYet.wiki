@@ -1,2 +1,2 @@
-# **Project Outline schedule.**
+# **Project Outline Schedule.**
 
