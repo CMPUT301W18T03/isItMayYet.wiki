@@ -26,6 +26,7 @@
 
 ## Table of Contents
 1. [AddRequestedTask](Use-Cases#AddRequestedTask)
+2. [ViewRequestedTasks](Use-Cases#ViewRequestedTasks)
 
 
 
