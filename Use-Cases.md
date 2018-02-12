@@ -49,7 +49,7 @@
 | **Exceptions** | Upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation |
 | **Qualities** |To be implemented.|
 | **Constraints** | 2. Task name is required |
-|                 | 4. Brief description of the task is required|
+|                 | 4. Brief description of the task is required |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -70,6 +70,32 @@
 | **Exceptions** | User will be presented an empty list if they have no pre-existing tasks |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### EditRequestedTask
+| **Use Case 1** | EditRequestedTask |
+|:--- | :--- |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester edits an existing task from their set of requested tasks |
+| **Trigger** | Requester chooses to edit a task from their set of requested tasks | 
+| **Precondition** | 1. User (Requester) has at least one pre-existing requested task |
+| **Postcondition** | On success, specified task to be edited is updated with the changes to the details (task name, description, and status) |
+| **Basic Flow** | 1. User chooses a task from their list to edit
+|                | 2. User chooses to edit the task from their list
+|                | 3. System displays current details of the task while allowing for changes
+|                | 4. User makes changes to their desired fields
+|                | 5. User (Requester) enters chooses to save the changes
+|                | 6. System saves the changes to the User's task |
+| **Exceptions** | During editing, upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation before changes can be saved |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. User must have at least one existing task to choose |
+|                 | 5a. Task name is required, changes cannot be saved if there is no task name |
+|                 | 5b. Brief description of the task is required, changes cannot be saved if there is no description |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
