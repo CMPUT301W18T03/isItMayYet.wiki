@@ -20,3 +20,6 @@
 |                | 2. Step 2 - Get ebola and know da wae
 |                | 3. Step 3 - ???? 
 |                | 4. Step 4 - Profit? |
+| **Exceptions** | Errors RIP |
+| **Qualities** | Current Status of User Case? ie. In Testing, etc. |
+
