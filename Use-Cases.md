@@ -6,7 +6,8 @@
 4. [ViewTask](Use-Cases#viewtask)
 5. [ChangeTaskStatus](Use-Cases#changetaskstatus)
 6. [AddUserProfile](Use-Cases#adduserprofile)
-
+7. [EditUserProfile](Use-Cases#edituserprofile)
+8. [ViewUserProfile](Use-Cases#viewuserprofile)
 
 
 ***
@@ -46,7 +47,7 @@
 | **Postcondition** | On success, User is presented with a view of their tasks and their status |
 | **Basic Flow** | 1. User chooses to view their requested tasks
 |                | 2. System presents the tasks associated with the User along with the status of each request|
-| **Exceptions** | User will be presented an empty list if they have no pre-existing tasks |
+| **Exceptions** | User will be presented an empty list if they have no pre-existing tasks and therefore unable to view tasks |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
 | **Includes** |  |
@@ -114,7 +115,8 @@
 |                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)
 |                | 3. User chooses to change the task's status
 |                | 3a. Requester chooses to change the task's status to bidded, or assigned
-|                | 3b. Provider chooses to change the task's status to requested, or done
+|                | 3b. Provider chooses to change the task's status to requested, or done 
+|                | 4. System saves the changes to the task's status |
 | **Exceptions** | User will be unable to change a task's status if they have no pre-existing task as there will be no list to choose tasks from |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one pre-existing task to choose |
@@ -128,19 +130,61 @@
 | **Use Case 6** | AddUserProfile |
 |:--- | :--- |
 | **Related User Story** | US 03.01.01, US 03.02.01, US 03.03.01 |
-| **Participating Actors** | User (Requester/Provider) |
-| **Goal** | User changes the task's status to requested, bidded, assigned, or done |
-| **Trigger** | Requester/Provider chooses a pre-existing task to change its status | 
-| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
-| **Postcondition** | On success, the User is able to change the task's status |
-| **Basic Flow** | 1. User chooses a task from their list to view
-|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)
-|                | 3. User chooses to change the task's status
-|                | 3a. Requester chooses to change the task's status to requested, bidded, or assigned
-|                | 3b. Provider chooses to change the task's status to done
-| **Exceptions** | User will be unable to change a task's status if they have no pre-existing task as there will be no list to choose tasks from |
+| **Participating Actors** | User |
+| **Goal** | New profile is made for a new User including a unique username and their contact information |
+| **Trigger** | User chooses to make a new profile | 
+| **Precondition** | 1. User's desired username is unique and available |
+| **Postcondition** | On success, the User is able to create a new profile with their desired username and with their contact information |
+| **Basic Flow** | 1. User chooses to make a new profile
+|                | 2. System prompts the user to provide a unique username
+|                | 3. System prompts the user to provide contact information 
+|                | 4. System saves the new profile created along with the contact information |
+| **Exceptions** | Upon Constraint violation, the User will be prompted by the system of the violation and asked to correct the error |
 | **Qualities** |To be implemented.|
-| **Constraints** | 1. User must have at least one pre-existing task to choose |
+| **Constraints** | 2. Username chosen must be unique and available
+|                 | 3. Contact information cannot be left empty |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### EditUserProfile
+| **Use Case 7** | EditUserProfile |
+|:--- | :--- |
+| **Related User Story** | US 03.01.01, US 03.02.01, US 03.03.01 |
+| **Participating Actors** | User |
+| **Goal** | User is able to change the contact information associated with their profile |
+| **Trigger** | User chooses to update the contact information in their profile | 
+| **Precondition** | 1. User has a pre-existing profile with contact information to update |
+| **Postcondition** | On success, the User is able to update the contact information on their profile |
+| **Basic Flow** | 1. User chooses to update their profile
+|                | 2. System prompts the user to provide contact information
+|                | 3. User confirms the contact information and chooses to update the contact information 
+|                | 4. System saves the changes to the contact information |
+| **Exceptions** |  |
+| **Qualities** |To be implemented.|
+| **Constraints** | 2. Contact information cannot be left empty |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### ViewUserProfile
+| **Use Case 8** | ViewUserProfile |
+|:--- | :--- |
+| **Related User Story** | US 03.01.01, US 03.02.01, US 03.03.01 |
+| **Participating Actors** | User |
+| **Goal** | User is able to view the contact information associated with a profile/username |
+| **Trigger** | User chooses to view the contact information of a chosen profile | 
+| **Precondition** | 1. User has a desired existing profile/username to check |
+| **Postcondition** | On success, the User is able to view the contact information associated with the selected profile |
+| **Basic Flow** | 1. User chooses an existing profile to view
+|                | 2. System displays the contact information associated with the profile the User chose to view |
+| **Exceptions** |  |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. The profile to be viewed by the User must exist |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
