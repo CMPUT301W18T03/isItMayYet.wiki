@@ -8,6 +8,7 @@
 6. [AddUserProfile](Use-Cases#adduserprofile)
 7. [EditUserProfile](Use-Cases#edituserprofile)
 8. [ViewUserProfile](Use-Cases#viewuserprofile)
+9. [SearchRequestedTask](Use-Cases#searchrequestedtask)
 
 
 ***
@@ -185,6 +186,51 @@
 | **Exceptions** |  |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. The profile to be viewed by the User must exist |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### SearchRequestedTask
+| **Use Case 9** | SearchRequestedTask |
+|:--- | :--- |
+| **Related User Story** | US 04.01.01, US 04.02.01, US 01.XX.XX, US 02.XX.XX |
+| **Participating Actors** | User (Provider) |
+| **Goal** | Provider is able to search for tasks with the status requested or bidded wherein the provided keywords are present within the task's description |
+| **Trigger** | Provider chooses to search tasks | 
+| **Precondition** | 1. Provider has an account/profile and is logged in |
+| **Postcondition** | On success, the Provider is able to view a filtered list of requested/bidded tasks with the provided keywords within their task description |
+| **Basic Flow** | 1. User (Provider) chooses to make a search
+|                | 2. System prompts the User to provide keyword or keywords
+|                | 3. System displays all requested/bidded tasks with the keywords present in their description with all its details such as its requester's username, the title, the status, and the lowest bid (if any) |
+| **Exceptions** |  |
+| **Qualities** |To be implemented.|
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### BidOnTask
+| **Use Case 10** | BidOnTask |
+|:--- | :--- |
+| **Related User Story** | US 05.01.01, US 05.02.01, US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01, US 05.07.01, US 01.XX.XX, US 02.XX.XX, US 04.XX.XX |
+| **Participating Actors** | User (Provider) |
+| **Goal** | Provider is able to bid on tasks with the status requested or bidded with the monetary amount they provide |
+| **Trigger** | Provider chooses a task to bid on | 
+| **Precondition** | 1. Provider has an account/profile and is logged in
+|                  | 2. Task chosen is of status requested or bidded |
+| **Postcondition** | On success, the Provider is able to bid on their chosen task |
+| **Basic Flow** | 1. User (Provider) chooses to make a bid on a chosen task
+|                | 2. System prompts the User to provide the monetary amount they want to bid on the task
+|                | 2a. System prompts the User of bid success
+|                | 3. System saves the bid and the User's information on the task
+|                | 4. System informs task requester of the bid made |
+| **Exceptions** | On Constraint, User is informed of the error and is asked to correct it |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. Task must be of requested or bidded status |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
