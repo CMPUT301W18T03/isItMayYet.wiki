@@ -3,6 +3,9 @@
 1. [AddRequestedTask](Use-Cases#addrequestedtask)
 2. [ViewRequestedTasks](Use-Cases#viewrequestedtasks)
 3. [EditRequestedTask](Use-Cases#editrequestedtask)
+4. [ViewTask](Use-Cases#viewtask)
+5. [ChangeTaskStatus](Use-Cases#changetaskstatus)
+6. [AddUserProfile](Use-Cases#adduserprofile)
 
 
 
@@ -65,20 +68,84 @@
 |                | 2. User chooses to edit the task from their list
 |                | 3. System displays current details of the task while allowing for changes
 |                | 4. User makes changes to their desired fields
-|                | 5. User (Requester) enters chooses to save the changes
+|                | 5. User (Requester) chooses to save the changes
 |                | 6. System saves the changes to the User's task |
 | **Exceptions** | During editing, upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation before changes can be saved |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one existing task to choose |
-|                 | 5a. Task name is required, changes cannot be saved if there is no task name |
-|                 | 5b. Brief description of the task is required, changes cannot be saved if there is no description |
+|                 | 4a. Task name is required, changes cannot be saved if there is no task name |
+|                 | 4b. Brief description of the task is required, changes cannot be saved if there is no description |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
 | **Notes** |  |
 | **Open Issues** |  |
 
+#### ViewTask
+| **Use Case 4** | ViewTask |
+|:--- | :--- |
+| **Related User Story** | US 02.01.01, US 02.02.01, US 01.XX.XX |
+| **Participating Actors** | User (Requester/Provider) |
+| **Goal** | User views all the details associated with the chosen task in their set of tasks |
+| **Trigger** | Requester/Provider chooses a pre-existing task to view all of its associated details | 
+| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
+| **Postcondition** | On success, the User is able to view the details of the specified task, namely the task name, description, status, and lowest bid (if any) |
+| **Basic Flow** | 1. User chooses a task from their list to view
+|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any) |
+| **Exceptions** | User will be unable to view a task if they have no pre-existing task as there will be no list to choose tasks from |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. User must have at least one pre-existing task to choose |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
+#### ChangeTaskStatus
+| **Use Case 5** | ChangeTaskStatus |
+|:--- | :--- |
+| **Related User Story** | US 02.01.01, US 02.02.01, US 01.XX.XX, US 07.01.01, US 07.02.01 |
+| **Participating Actors** | User (Requester/Provider) |
+| **Goal** | User changes the task's status to requested, bidded, assigned, or done |
+| **Trigger** | Requester/Provider chooses a pre-existing task to change its status | 
+| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
+| **Postcondition** | On success, the User is able to change the task's status |
+| **Basic Flow** | 1. User chooses a task from their list to view
+|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)
+|                | 3. User chooses to change the task's status
+|                | 3a. Requester chooses to change the task's status to bidded, or assigned
+|                | 3b. Provider chooses to change the task's status to requested, or done
+| **Exceptions** | User will be unable to change a task's status if they have no pre-existing task as there will be no list to choose tasks from |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. User must have at least one pre-existing task to choose |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### AddUserProfile
+| **Use Case 6** | AddUserProfile |
+|:--- | :--- |
+| **Related User Story** | US 03.01.01, US 03.02.01, US 03.03.01 |
+| **Participating Actors** | User (Requester/Provider) |
+| **Goal** | User changes the task's status to requested, bidded, assigned, or done |
+| **Trigger** | Requester/Provider chooses a pre-existing task to change its status | 
+| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
+| **Postcondition** | On success, the User is able to change the task's status |
+| **Basic Flow** | 1. User chooses a task from their list to view
+|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)
+|                | 3. User chooses to change the task's status
+|                | 3a. Requester chooses to change the task's status to requested, bidded, or assigned
+|                | 3b. Provider chooses to change the task's status to done
+| **Exceptions** | User will be unable to change a task's status if they have no pre-existing task as there will be no list to choose tasks from |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. User must have at least one pre-existing task to choose |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 
 
