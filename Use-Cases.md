@@ -33,7 +33,7 @@
 | **Open Issues** |  |
 
 #### ViewRequestedTasks
-| **Use Case 1** | ViewRequestedTasks |
+| **Use Case 2** | ViewRequestedTasks |
 |:--- | :--- |
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
 | **Participating Actors** | User (Requester) |
@@ -53,7 +53,7 @@
 | **Open Issues** |  |
 
 #### EditRequestedTask
-| **Use Case 1** | EditRequestedTask |
+| **Use Case 3** | EditRequestedTask |
 |:--- | :--- |
 | **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
 | **Participating Actors** | User (Requester) |
