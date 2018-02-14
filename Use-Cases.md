@@ -23,11 +23,10 @@
 
 18. [SetPicture](Use-Cases#setpicture)
 19. [ViewPicture](Use-Cases#viewpicture)
-20. [ExceptionPictureSizeTooBig](Use-Cases#exceptionPictureSizeTooBig)
 
-21. [SetLocation](Use-Cases#setlocation)
-22. [ViewLocation](Use-Cases#viewlocation)
-23. [ViewTaskMapInterface](Use-Cases#viewtaskmapinterface)
+20. [SetLocation](Use-Cases#setlocation)
+21. [ViewLocation](Use-Cases#viewlocation)
+22. [ViewTaskMapInterface](Use-Cases#viewtaskmapinterface)
 
 
 
@@ -444,3 +443,23 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+#### SetPicture
+| **Use Case 18** | SetPicture |
+| :--- | :--- |
+| **Related User Story** | US 09.01.01,  ... |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Set the task's picture. |
+| **Trigger** | User (Requestor) selects picture to set to task | 
+| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
+| **Postcondition** | On success, program sets picture to be associated with task |
+| **Basic Flow** | 1. System displays opportunity to set picture on task
+|                | 2. User (Requester) enacts opportunity and selects picture to set
+|                | 3. System saves and associates picture to the task at hand 
+| **Exceptions** | Picture must be under 65536 bytes in size |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
