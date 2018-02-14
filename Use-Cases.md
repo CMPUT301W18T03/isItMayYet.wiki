@@ -9,6 +9,10 @@
 7. [EditUserProfile](Use-Cases#edituserprofile)
 8. [ViewUserProfile](Use-Cases#viewuserprofile)
 9. [SearchRequestedTask](Use-Cases#searchrequestedtask)
+10. [BidOnTask](Use-Cases#bidontask)
+11. [ViewTasksToProvide](Use-Cases#viewtaskstoprovide)
+12. [ViewBiddedTasks](Use-Cases#viewbiddedtasks)
+
 
 
 ***
@@ -21,7 +25,8 @@
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester adds a task to their list of tasks |
 | **Trigger** | Requester chooses to add a task with their account | 
-| **Precondition** | 1. User (Requester) has a title for the task to be added and a brief description of the task to include |
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. User (Requester) has a title for the task to be added and a brief description of the task to include |
 | **Postcondition** | On success, task is added with the status of 'requested' to the Requester's set of tasks |
 | **Basic Flow** | 1. System prompts for task name
 |                | 2. User (Requester) enters a name for the task
@@ -44,7 +49,7 @@
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester views their list of tasks and their current status |
 | **Trigger** | Requester chooses to view their list of tasks | 
-| **Precondition** | 1. User (Requester) has a profile/account for their tasks to be associated with |
+| **Precondition** | 1. User (Requester) has a profile/account for their tasks to be associated with and is logged in |
 | **Postcondition** | On success, User is presented with a view of their tasks and their status |
 | **Basic Flow** | 1. User chooses to view their requested tasks
 |                | 2. System presents the tasks associated with the User along with the status of each request|
@@ -64,7 +69,8 @@
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester edits an existing task from their set of requested tasks |
 | **Trigger** | Requester chooses to edit a task from their set of requested tasks | 
-| **Precondition** | 1. User (Requester) has at least one pre-existing requested task |
+| **Precondition** | 1. User has a profile/account and is logged in
+|                  | 2. User (Requester) has at least one pre-existing requested task |
 | **Postcondition** | On success, specified task to be edited is updated with the changes to the details (task name, description, and status) |
 | **Basic Flow** | 1. User chooses a task from their list to edit
 |                | 2. User chooses to edit the task from their list
@@ -86,14 +92,15 @@
 #### ViewTask
 | **Use Case 4** | ViewTask |
 |:--- | :--- |
-| **Related User Story** | US 02.01.01, US 02.02.01, US 01.XX.XX |
+| **Related User Story** | US 05.05.01, US 02.01.01, US 02.02.01, US 01.XX.XX |
 | **Participating Actors** | User (Requester/Provider) |
 | **Goal** | User views all the details associated with the chosen task in their set of tasks |
 | **Trigger** | Requester/Provider chooses a pre-existing task to view all of its associated details | 
-| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. User has at least one pre-existing task requested or to provide |
 | **Postcondition** | On success, the User is able to view the details of the specified task, namely the task name, description, status, and lowest bid (if any) |
 | **Basic Flow** | 1. User chooses a task from their list to view
-|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any) |
+|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)  along with the requester's name, bidders' names, and bids |
 | **Exceptions** | User will be unable to view a task if they have no pre-existing task as there will be no list to choose tasks from |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one pre-existing task to choose |
@@ -110,7 +117,8 @@
 | **Participating Actors** | User (Requester/Provider) |
 | **Goal** | User changes the task's status to requested, bidded, assigned, or done |
 | **Trigger** | Requester/Provider chooses a pre-existing task to change its status | 
-| **Precondition** | 1. User has at least one pre-existing task requested or to provide |
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. User has at least one pre-existing task requested or to provide |
 | **Postcondition** | On success, the User is able to change the task's status |
 | **Basic Flow** | 1. User chooses a task from their list to view
 |                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)
@@ -134,7 +142,8 @@
 | **Participating Actors** | User |
 | **Goal** | New profile is made for a new User including a unique username and their contact information |
 | **Trigger** | User chooses to make a new profile | 
-| **Precondition** | 1. User's desired username is unique and available |
+| **Precondition** | 1. User's desired username is unique and available
+|                  | 2. User is logged in on their account |
 | **Postcondition** | On success, the User is able to create a new profile with their desired username and with their contact information |
 | **Basic Flow** | 1. User chooses to make a new profile
 |                | 2. System prompts the user to provide a unique username
@@ -157,7 +166,8 @@
 | **Participating Actors** | User |
 | **Goal** | User is able to change the contact information associated with their profile |
 | **Trigger** | User chooses to update the contact information in their profile | 
-| **Precondition** | 1. User has a pre-existing profile with contact information to update |
+| **Precondition** | 1. User has a pre-existing profile with contact information to update 
+|                  | 2. User is logged in on their profile |
 | **Postcondition** | On success, the User is able to update the contact information on their profile |
 | **Basic Flow** | 1. User chooses to update their profile
 |                | 2. System prompts the user to provide contact information
@@ -179,7 +189,8 @@
 | **Participating Actors** | User |
 | **Goal** | User is able to view the contact information associated with a profile/username |
 | **Trigger** | User chooses to view the contact information of a chosen profile | 
-| **Precondition** | 1. User has a desired existing profile/username to check |
+| **Precondition** | 1. User has a profile/username and is logged in to their account
+|                  | 2. User has a desired existing profile/username to check |
 | **Postcondition** | On success, the User is able to view the contact information associated with the selected profile |
 | **Basic Flow** | 1. User chooses an existing profile to view
 |                | 2. System displays the contact information associated with the profile the User chose to view |
@@ -237,7 +248,89 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+#### ViewTasksToProvide
+| **Use Case 11** | ViewTasksToProvide |
+|:--- | :--- |
+| **Related User Story** | US 05.01.01, US 05.02.01, US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01, US 05.07.01, US 01.XX.XX, US 02.XX.XX, US 04.XX.XX |
+| **Participating Actors** | User (Provider) |
+| **Goal** | Provider is able to view a list of requested/bidded tasks wherein the User made bids |
+| **Trigger** | Provider chooses to view the tasks where they have made bids | 
+| **Precondition** | 1. Provider has an account/profile and is logged in
+|                  | 2. Provider has previously made a bid on at least one requested task |
+| **Postcondition** | On success, the Provider is given a list of tasks and all of its details such as its requester's username, the title, the status, the lowest bid so far (if any), and the Provider's bid |
+| **Basic Flow** | 1. User (Provider) chooses to view the requested/bidded tasks wherein the User made bids
+|                | 2. System lists the tasks and displays its requester's username, the title, the status, the lowest bid so far (if any), and the Provider's bid |
+| **Exceptions** | On Constraint, User is informed of the error |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. Provider must have pre-existing bids |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
+#### ViewBiddedTasks
+| **Use Case 12** | ViewBiddedTasks |
+|:--- | :--- |
+| **Related User Story** | US 05.01.01, US 05.02.01, US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01, US 05.07.01, US 01.XX.XX, US 02.XX.XX, US 04.XX.XX |
+| **Participating Actors** | User (Requester) |
+| **Goal** | User (Requester) is able to view a list of their tasks which have been bidded on and have the bidded status |
+| **Trigger** | User chooses to view the tasks they have requested and are currently with the status of bidded | 
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. Requester has bids on at least one requested task |
+| **Postcondition** | On success, the Requester is given a list of tasks and all of its details such as its bidders' usernames, the lowest bid so far (if any), and the bidders' bids |
+| **Basic Flow** | 1. User (Requester) chooses to view the requested/bidded tasks wherein the Providers have made bids
+|                | 2. System displays list of tasks and displays its bidders' usernames, the bids, and the lowest bid so far. |
+| **Exceptions** | On Constraint, User is informed of the error |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### AcceptBid
+| **Use Case 13** | AcceptBid |
+|:--- | :--- |
+| **Related User Story** | US 05.01.01, US 05.02.01, US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01, US 05.07.01, US 01.XX.XX, US 02.XX.XX, US 04.XX.XX |
+| **Participating Actors** | User (Requester) |
+| **Goal** | User (Requester) accepts the bid and assigns the task to the Provider |
+| **Trigger** | User chooses a bid and accepts the bid | 
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. Requester has bids on at least one requested task |
+| **Postcondition** | On success, the Requester's requested task is assigned to a Provider as their bid is accepted for the task |
+| **Basic Flow** | 1. User (Requester) chooses to view the desired bid from the bids on a requested task
+|                | 2. System saves the bid and assigns the task to the successful bidder (Provider) |
+| **Exceptions** | On Constraint, User is informed of the error |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### DeclineBid
+| **Use Case 14** | DeclineBid |
+|:--- | :--- |
+| **Related User Story** | US 05.01.01, US 05.02.01, US 05.03.01, US 05.04.01, US 05.05.01, US 05.06.01, US 05.07.01, US 01.XX.XX, US 02.XX.XX, US 04.XX.XX |
+| **Participating Actors** | User (Requester) |
+| **Goal** | User (Requester) declines a bid and removes it from the bids on the requested task |
+| **Trigger** | User chooses a bid and declines the bid | 
+| **Precondition** | 1. User has an account/profile and is logged in
+|                  | 2. Requester has bids on at least one requested task |
+| **Postcondition** | On success, the bid is removed from the requested task's bids |
+| **Basic Flow** | 1. User (Requester) chooses to view the desired bid to decline
+|                | 2. System removes the bid and the bidder (Provider) from the requested task |
+| **Exceptions** | On Constraint, User is informed of the error |
+| **Qualities** |To be implemented.|
+| **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
 
 
 #### SampleFormat
