@@ -12,6 +12,8 @@
 10. [BidOnTask](Use-Cases#bidontask)
 11. [ViewTasksToProvide](Use-Cases#viewtaskstoprovide)
 12. [ViewBiddedTasks](Use-Cases#viewbiddedtasks)
+13. [AcceptBid](Use-Cases#acceptbid)
+14. [DeclineBid](Use-Cases#declinebid)
 
 
 
@@ -21,7 +23,7 @@
 #### AddRequestedTask
 | **Use Case 1** | AddRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester adds a task to their list of tasks |
 | **Trigger** | Requester chooses to add a task with their account | 
@@ -31,11 +33,14 @@
 | **Basic Flow** | 1. System prompts for task name
 |                | 2. User (Requester) enters a name for the task
 |                | 3. System prompts for a description of the task
-|                | 4. User (Requester) enters a brief description |
+|                | 4. User (Requester) enters a brief description 
+|                | 5. (Optional) User adds a photo or multiple photos to the task
+|                | 6. (Optional) User adds a geo location to the task |
 | **Exceptions** | Upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation |
 | **Qualities** |To be implemented.|
 | **Constraints** | 2. Task name is required |
-|                 | 4. Brief description of the task is required |
+|                 | 4. Brief description of the task is required
+|                 | 5. Photo size under 65536 bytes in size |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -92,7 +97,7 @@
 #### ViewTask
 | **Use Case 4** | ViewTask |
 |:--- | :--- |
-| **Related User Story** | US 05.05.01, US 02.01.01, US 02.02.01, US 01.XX.XX |
+| **Related User Story** | US 05.05.01, US 02.01.01, US 02.02.01, US 01.XX.XX, US 09.02.01, US 10.02.01 |
 | **Participating Actors** | User (Requester/Provider) |
 | **Goal** | User views all the details associated with the chosen task in their set of tasks |
 | **Trigger** | Requester/Provider chooses a pre-existing task to view all of its associated details | 
@@ -100,7 +105,7 @@
 |                  | 2. User has at least one pre-existing task requested or to provide |
 | **Postcondition** | On success, the User is able to view the details of the specified task, namely the task name, description, status, and lowest bid (if any) |
 | **Basic Flow** | 1. User chooses a task from their list to view
-|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)  along with the requester's name, bidders' names, and bids |
+|                | 2. System displays the chosen task's current name, description, status, and lowest bid (if any)  along with the requester's name, bidders' names, bids, photos, and location |
 | **Exceptions** | User will be unable to view a task if they have no pre-existing task as there will be no list to choose tasks from |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one pre-existing task to choose |
