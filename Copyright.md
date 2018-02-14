@@ -1,4 +1,4 @@
-Copyright (c) 2018, Hing Yue Lam, Nikita Yevtukh
+Copyright (c) 2018, Hing Yue Lam, Nikita Yevtukh, Jonah Quist
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
