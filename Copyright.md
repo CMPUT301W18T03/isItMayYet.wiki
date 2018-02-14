@@ -1,4 +1,4 @@
-Copyright (c) 2018, Hing Yue Lam, Nikita Yevtukh, Jonah Quist
+Copyright (c) 2018, Luis Alido, John Chmilar, Kiefer Von Gaza, Jonah Quist, Nikita Yevtukh, Hing Yue Lam
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
