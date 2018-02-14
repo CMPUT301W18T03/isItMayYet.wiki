@@ -15,15 +15,15 @@
 13. [AcceptBid](Use-Cases#acceptbid)
 14. [DeclineBid](Use-Cases#declinebid)
 
-15. [viewTaskList](Use-Cases#viewtasklist)
+15. [ViewTaskList](Use-Cases#viewtasklist)
 
 16. [SetTaskStatus](Use-Cases#settaskstatus)
 
 17. [SynchronizeTask](Use-Cases#synchronizetask)
 
-18. [setPicture](Use-Cases#setpicture)
-19. [viewPicture](Use-Cases#viewpicture)
-20. [exceptionPictureSizeTooBig](Use-Cases#exceptionPictureSizeTooBig)
+18. [SetPicture](Use-Cases#setpicture)
+19. [ViewPicture](Use-Cases#viewpicture)
+20. [ExceptionPictureSizeTooBig](Use-Cases#exceptionPictureSizeTooBig)
 
 21. [SetLocation](Use-Cases#setlocation)
 22. [ViewLocation](Use-Cases#viewlocation)
@@ -377,3 +377,26 @@
 | **Related Artifacts** |Other related stuff|
 | **Notes** |Copy this for formatting if Use Cases are missing|
 | **Open Issues** |For testing stuff|
+
+#### ViewTaskList
+| **Use Case 15** | ViewTaskList |
+| :--- | :--- |
+| **Related User Story** | US 06.01.01, US 06.02.01, ... |
+| **Participating Actors** | User (Provider or Requester) |
+| **Goal** | Provider views a list of tasks assigned with details including accepted bid |
+|	| Requester view a list of tasks assigned with details including accepted bid and status |
+| **Trigger** | Provider or Requestor chooses to view the list of tasks | 
+| **Precondition** | 1. User (Provider or Requestor) has an account/profile and is logged in |
+| **Postcondition** | On success, system waits for user input |
+| **Basic Flow** | 1. System prompts for task list
+|                | 2. User (Provider or Requester) enacts opportunity for task list
+|                | 3. System displays a list of tasks with its information and await user input
+| **Exceptions** |  |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
