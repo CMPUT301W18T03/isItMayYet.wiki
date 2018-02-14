@@ -1,11 +1,17 @@
 ### Task
-A set of requirements provided by a requester to be fulfilled by a provider. Tasks have an associated title, description, current lowest bid, and status.
+A set of requirements provided by a requester to be fulfilled by a provider. Tasks have an associated title, description, bids, and status.
+
+### Status
+The current state of a task. Tasks can be "requested", "assigned", or "completed"
+#### Requested
+The task has been posted by a requester but not assigned to a provider.
+#### Assigned
+The task has been assigned to a provider but not completed.
+#### Completed
+The task has been completed by a provider and confirmed by a requester.
 
 ### Fulfill
 A task is considered fulfilled when the requirements of the task have been completed by the provider.
-
-### Complete
-A task is considered complete when the requester marks the task as such.
 
 ### Bid
 An amount of money suggested by a provider for the fulfillment of a task. The provider receives the value of their bid upon completion of the task.
