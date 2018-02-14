@@ -3,12 +3,17 @@ A set of requirements provided by a requester to be fulfilled by a provider. Tas
 
 ### Status
 The current state of a task. Tasks can be "requested", "assigned", or "completed"
-#### Requested
-The task has been posted by a requester but not assigned to a provider.
-#### Assigned
-The task has been assigned to a provider but not completed.
-#### Completed
-The task has been completed by a provider and confirmed by a requester.
+* #### Requested
+
+    The task has been posted by a requester but not assigned to a provider.
+
+* #### Assigned  
+
+    The task has been assigned to a provider but not completed.
+
+* #### Completed
+
+    The task has been completed by a provider and confirmed by a requester.
 
 ### Fulfill
 A task is considered fulfilled when the requirements of the task have been completed by the provider.
