@@ -8,7 +8,7 @@ A task is considered fulfilled when the requirements of the task have been compl
 A task is considered complete when the requester marks the task as such.
 
 ### Bid
-An amount of money suggested by a provider for the fulfillment of a task. The provider receives the value of their bid
+An amount of money suggested by a provider for the fulfillment of a task. The provider receives the value of their bid upon completion of the task.
 
 ### Requester
 A user who creates a task. Also responsible for selecting a provider from the bids on a task, and paying the provider's bid upon fulfillment.
