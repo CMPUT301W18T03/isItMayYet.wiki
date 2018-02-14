@@ -400,3 +400,47 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
+#### SetTaskStatus
+| **Use Case 16** | SetTaskStatus |
+| :--- | :--- |
+| **Related User Story** | US 07.01.01, US 07.02.01,  ... |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester sets a task with a status of either done, when its completed, or requested, when its not completed |
+| **Trigger** | Requestor selects the status of the task to 'done' or 'requested' | 
+| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
+|		| 2. User (Requestor) has a task created |
+| **Postcondition** | On success, system updates the task's information of its status to 'done' or 'requested' |
+| **Basic Flow** | 1. System displays opportunity to change status of the task
+|                | 2. User (Requester) enacts opportunity to change status of the task of either 'done' or 'requested'
+|                | 3. System updates status of task once User completes selection.
+| **Exceptions** |  |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### SynchronizeTask
+| **Use Case 17** | SynchronizeTask |
+| :--- | :--- |
+| **Related User Story** | US 08.01.01,  ... |
+| **Participating Actors** | User (Requester) |
+| **Goal** | All tasks that was added within the application when it is offline will update information within the databases. |
+| **Trigger** | Appliction gains internet access from no internt access | 
+| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
+|		| 2. Application did not have internet access before |
+| **Postcondition** | On success, system updates online information using new tasks found from application |
+| **Basic Flow** | 1. System checks for application's internet access
+|                | 2. User (Requester) allows application's access to the internet
+|                | 3. System uploads information to centralized database; updates with newfound tasks in application 
+| **Exceptions** |  |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
