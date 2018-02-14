@@ -26,3 +26,6 @@ A user who creates a task. Also responsible for selecting a provider from the bi
 
 ### Provider
 A user who expresses intent to fulfill a task by placing a bid.
+
+### User
+A client of the application. Users have associated bids, tasks, unique username, and contact information. Users can obtain a username using the application.
