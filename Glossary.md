@@ -1,5 +1,5 @@
 ### Task
-A set of requirements provided by a requester to be fulfilled by a provider. Tasks have an associated title, description, bids, and status.
+A set of requirements provided by a requester to be fulfilled by a provider. Tasks have an associated title, description, bids, and status. Tasks can also have an associated location and photos.
 
 ### Status
 The current state of a task. Tasks can be "requested", "assigned", or "completed"
@@ -22,7 +22,7 @@ A task is considered fulfilled when the requirements of the task have been compl
 An amount of money suggested by a provider for the fulfillment of a task. The provider receives the value of their bid upon completion of the task.
 
 ### Requester
-A user who creates a task. Also responsible for selecting a provider from the bids on a task, and paying the provider's bid upon fulfillment.
+A user who creates a task. Also responsible for selecting a provider from the bids on a task, and marking the task as completed upon fulfillment.
 
 ### Provider
 A user who expresses intent to fulfill a task by placing a bid.
