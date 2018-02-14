@@ -15,6 +15,20 @@
 13. [AcceptBid](Use-Cases#acceptbid)
 14. [DeclineBid](Use-Cases#declinebid)
 
+55. [viewTaskList](Use-Cases#viewtasklist)
+
+66. [SetTaskStatus](Use-Cases#settaskstatus)
+
+77. [SynchronizeTask](Use-Cases#synchronizetask)
+
+88. [setPicture](Use-Cases#setpicture)
+88. [viewPicture](Use-Cases#viewpicture)
+88. [exceptionPictureSizeTooBig](Use-Cases#exceptionPictureSizeTooBig)
+
+99. [SetLocation](Use-Cases#setlocation)
+99. [ViewLocation](Use-Cases#viewlocation)
+99. [ViewTaskMapInterface](Use-Cases#viewtaskmapinterface)
+
 
 
 ***
