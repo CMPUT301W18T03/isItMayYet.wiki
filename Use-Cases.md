@@ -355,7 +355,7 @@
 | **Postcondition** | On success, system displays the list of tasks with the status assigned to the user |
 | **Basic Flow** | 1. User chooses to view a list of their assigned tasks
 |                | 2. System displays a list of tasks with the status assigned along with all of its information such as provider/requester's username, the title, the status, and the accepted bid for the task |
-| **Exceptions** |  |
+| **Exceptions** | No assigned tasks will display a message on screen to inform the User |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
 | **Includes** |  |
@@ -370,7 +370,7 @@
 | **Related User Story** | US 07.01.01, US 07.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester sets a task with a status of either done, when its completed, or requested, when its not completed |
-| **Trigger** | Requestor selects the status of the task to 'done' or 'requested' | 
+| **Trigger** | Requester selects the status of the task to 'done' or 'requested' | 
 | **Precondition** | 1. User (Requester) has an account/profile and is logged in |
 |		   | 2. User (Requester) has a pre-existing task or tasks created |
 | **Postcondition** | On success, system updates the task's information of its status to 'done' or 'requested' |
@@ -413,12 +413,14 @@
 | :--- | :--- |
 | **Related User Story** | US 10.03.01 |
 | **Participating Actors** | User |
-| **Goal** |  |
-| **Trigger** |  | 
-| **Precondition** |  |
-| **Postcondition** |  |
-| **Basic Flow** |  |
-| **Exceptions** |  |
+| **Goal** | Mapped tasks (of status requested or bidded) are displayed to the User within a 5 km radius |
+| **Trigger** | User chooses to view a map of tasks with locations and with the status of requested or bidded | 
+| **Precondition** | 1. Map is given permission to access GPS 
+|                  | 2. User must have an account/username and must be logged in |
+| **Postcondition** | Upon success, system presents the user with a map showing the requested/bidded tasks and their locations |
+| **Basic Flow** | 1. User chooses to view a map of tasks
+|                | 2. System displays the map of tasks within the User's 5 km radius |
+| **Exceptions** | If no task with a mapped location is within the 5km radius, a message will be shown to inform the User |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
 | **Includes** |  |
