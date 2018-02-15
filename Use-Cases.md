@@ -16,9 +16,7 @@
 15. [ViewAssignedTasks](Use-Cases#viewassignedtasks)
 16. [SetTaskStatus](Use-Cases#settaskstatus)
 17. [SynchronizeTask](Use-Cases#synchronizetask)
-20. [SetLocation](Use-Cases#setlocation)
-21. [ViewLocation](Use-Cases#viewlocation)
-22. [ViewTaskMapInterface](Use-Cases#viewtaskmapinterface)
+18. [ViewMappedTasks](Use-Cases#viewmappedtasks)
 
 
 
@@ -373,12 +371,12 @@
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester sets a task with a status of either done, when its completed, or requested, when its not completed |
 | **Trigger** | Requestor selects the status of the task to 'done' or 'requested' | 
-| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
-|		| 2. User (Requestor) has a task created |
+| **Precondition** | 1. User (Requester) has an account/profile and is logged in |
+|		   | 2. User (Requester) has a pre-existing task or tasks created |
 | **Postcondition** | On success, system updates the task's information of its status to 'done' or 'requested' |
 | **Basic Flow** | 1. System displays opportunity to change status of the task
 |                | 2. User (Requester) enacts opportunity to change status of the task of either 'done' or 'requested'
-|                | 3. System updates status of task once User completes selection.
+|                | 3. System updates status of task once User completes selection. |
 | **Exceptions** |  |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
@@ -391,16 +389,35 @@
 #### SynchronizeTask
 | **Use Case 17** | SynchronizeTask |
 | :--- | :--- |
-| **Related User Story** | US 08.01.01,  ... |
+| **Related User Story** | US 08.01.01 |
 | **Participating Actors** | User (Requester) |
-| **Goal** | All tasks that was added within the application when it is offline will update information within the databases. |
-| **Trigger** | Appliction gains internet access from no internt access | 
-| **Precondition** | 1. User (Requester) has an account/profile and is logged in |
-|		| 2. Application did not have internet access before |
+| **Goal** | All tasks that were added within the application while it is offline will update information within the databases. |
+| **Trigger** | Application gains internet access from being offline | 
+| **Precondition** | 1. User (Requester) has an account/profile and is logged in 
+|		   | 2. Application did not have internet access before |
 | **Postcondition** | On success, system updates online information using new tasks found from application |
 | **Basic Flow** | 1. System checks for application's internet access
 |                | 2. User (Requester) allows application's access to the internet
 |                | 3. System uploads information to centralized database; updates with newfound tasks in application 
+| **Exceptions** |  |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** |  |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### ViewMappedTasks
+| **Use Case 18** | ViewMappedTasks |
+| :--- | :--- |
+| **Related User Story** | US 10.03.01 |
+| **Participating Actors** | User |
+| **Goal** |  |
+| **Trigger** |  | 
+| **Precondition** |  |
+| **Postcondition** |  |
+| **Basic Flow** |  |
 | **Exceptions** |  |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
