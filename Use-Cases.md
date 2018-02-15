@@ -1,5 +1,4 @@
 ## Table of Contents
-0000. [SampleFormat](Use-Cases#sampleformat)
 1. [AddRequestedTask](Use-Cases#addrequestedtask)
 2. [ViewRequestedTasks](Use-Cases#viewrequestedtasks)
 3. [EditRequestedTask](Use-Cases#editrequestedtask)
@@ -14,16 +13,9 @@
 12. [ViewBiddedTasks](Use-Cases#viewbiddedtasks)
 13. [AcceptBid](Use-Cases#acceptbid)
 14. [DeclineBid](Use-Cases#declinebid)
-
-15. [ViewTaskList](Use-Cases#viewtasklist)
-
+15. [ViewAssignedTasks](Use-Cases#viewassignedtasks)
 16. [SetTaskStatus](Use-Cases#settaskstatus)
-
 17. [SynchronizeTask](Use-Cases#synchronizetask)
-
-18. [SetPicture](Use-Cases#setpicture)
-19. [ViewPicture](Use-Cases#viewpicture)
-
 20. [SetLocation](Use-Cases#setlocation)
 21. [ViewLocation](Use-Cases#viewlocation)
 22. [ViewTaskMapInterface](Use-Cases#viewtaskmapinterface)
@@ -63,7 +55,7 @@
 #### ViewRequestedTasks
 | **Use Case 2** | ViewRequestedTasks |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01, US 06.01.01, US 06.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester views their list of tasks and their current status |
 | **Trigger** | Requester chooses to view their list of tasks | 
@@ -83,7 +75,7 @@
 #### EditRequestedTask
 | **Use Case 3** | EditRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01 |
+| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester edits an existing task from their set of requested tasks |
 | **Trigger** | Requester chooses to edit a task from their set of requested tasks | 
@@ -94,13 +86,16 @@
 |                | 2. User chooses to edit the task from their list
 |                | 3. System displays current details of the task while allowing for changes
 |                | 4. User makes changes to their desired fields
+|                | 4a. (Optional) User adds a photo or multiple photos to the task
+|                | 4b. (Optional) User adds a geo location to the task 
 |                | 5. User (Requester) chooses to save the changes
 |                | 6. System saves the changes to the User's task |
 | **Exceptions** | During editing, upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation before changes can be saved |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one existing task to choose |
 |                 | 4a. Task name is required, changes cannot be saved if there is no task name |
-|                 | 4b. Brief description of the task is required, changes cannot be saved if there is no description |
+|                 | 4b. Brief description of the task is required, changes cannot be saved if there is no description
+|                 | 4aa. Photo must be of size 65536 bytes or below |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -350,59 +345,31 @@
 | **Notes** |  |
 | **Open Issues** |  |
 
-
-#### SampleFormat
-| **Use Case 1** | TestCase |
-|:--- | :--- |
-| **Related User Story** | Project Problem Description, US XX.XX.XX |
-| **Participating Actors** | User? |
-| **Goal** | TestCase Goal |
-| **Trigger** | UI trigger? Option choice etc. | 
-| **Precondition** | 1. Stuff here |
-|                  | 2. More stuff? |
-| **Postcondition** | Success? |
-| **Basic Flow** | 1. Step 1 - Find dead memes
-|                | 2. Step 2 - Get ebola and know da wae
-|                | 3. Step 3 - ???? 
-|                | 4. Step 4 - Profit? |
-| **Exceptions** | Errors RIP |
-| **Qualities** | Current Status of User Case? ie. In Testing, etc. |
-| **Constraints** | 2a. Required for basic flow Step 2 - be alive |
-|                 | 2b. Have no vaccine for ebola |
-|                 | 4a. T'Challa HYPEEEEE
-|                 | 4b. ![From Collider](http://cdn.collider.com/wp-content/uploads/2017/11/black-panther-poster.jpg)|
-| **Includes** |Whatever's included|
-| **Extends** |Whatever it extends|
-| **Related Artifacts** |Other related stuff|
-| **Notes** |Copy this for formatting if Use Cases are missing|
-| **Open Issues** |For testing stuff|
-
-#### ViewTaskList
-| **Use Case 15** | ViewTaskList |
+#### ViewAssignedTasks
+| **Use Case 15** | ViewAssignedTasks |
 | :--- | :--- |
-| **Related User Story** | US 06.01.01, US 06.02.01, ... |
+| **Related User Story** | US 06.01.01, US 06.02.01 |
 | **Participating Actors** | User (Provider or Requester) |
 | **Goal** | Provider views a list of tasks assigned with details including accepted bid |
-|	| Requester view a list of tasks assigned with details including accepted bid and status |
+|	   | Requester view a list of tasks assigned with details including accepted bid and status |
 | **Trigger** | Provider or Requestor chooses to view the list of tasks | 
 | **Precondition** | 1. User (Provider or Requestor) has an account/profile and is logged in |
-| **Postcondition** | On success, system waits for user input |
-| **Basic Flow** | 1. System prompts for task list
-|                | 2. User (Provider or Requester) enacts opportunity for task list
-|                | 3. System displays a list of tasks with its information and await user input
+| **Postcondition** | On success, system displays the list of tasks with the status assigned to the user |
+| **Basic Flow** | 1. User chooses to view a list of their assigned tasks
+|                | 2. System displays a list of tasks with the status assigned along with all of its information such as provider/requester's username, the title, the status, and the accepted bid for the task |
 | **Exceptions** |  |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
 | **Related Artifacts** |  |
-| **Notes** |  |
+| **Notes** | Possible application of a sort to show priority of either requested tasks or tasks to be provided |
 | **Open Issues** |  |
 
 #### SetTaskStatus
 | **Use Case 16** | SetTaskStatus |
 | :--- | :--- |
-| **Related User Story** | US 07.01.01, US 07.02.01,  ... |
+| **Related User Story** | US 07.01.01, US 07.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester sets a task with a status of either done, when its completed, or requested, when its not completed |
 | **Trigger** | Requestor selects the status of the task to 'done' or 'requested' | 
@@ -428,34 +395,13 @@
 | **Participating Actors** | User (Requester) |
 | **Goal** | All tasks that was added within the application when it is offline will update information within the databases. |
 | **Trigger** | Appliction gains internet access from no internt access | 
-| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
+| **Precondition** | 1. User (Requester) has an account/profile and is logged in |
 |		| 2. Application did not have internet access before |
 | **Postcondition** | On success, system updates online information using new tasks found from application |
 | **Basic Flow** | 1. System checks for application's internet access
 |                | 2. User (Requester) allows application's access to the internet
 |                | 3. System uploads information to centralized database; updates with newfound tasks in application 
 | **Exceptions** |  |
-| **Qualities** | To be implemented. |
-| **Constraints** |  |
-| **Includes** |  |
-| **Extends** |  |
-| **Related Artifacts** |  |
-| **Notes** |  |
-| **Open Issues** |  |
-
-#### SetPicture
-| **Use Case 18** | SetPicture |
-| :--- | :--- |
-| **Related User Story** | US 09.01.01,  ... |
-| **Participating Actors** | User (Requester) |
-| **Goal** | Set the task's picture. |
-| **Trigger** | User (Requestor) selects picture to set to task | 
-| **Precondition** | 1. User (Requestor) has an account/profile and is logged in |
-| **Postcondition** | On success, program sets picture to be associated with task |
-| **Basic Flow** | 1. System displays opportunity to set picture on task
-|                | 2. User (Requester) enacts opportunity and selects picture to set
-|                | 3. System saves and associates picture to the task at hand 
-| **Exceptions** | Picture must be under 65536 bytes in size |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
 | **Includes** |  |
