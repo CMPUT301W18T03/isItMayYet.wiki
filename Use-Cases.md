@@ -26,7 +26,7 @@
 #### AddRequestedTask
 | **Use Case 1** | AddRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04,01, US 09.01.01, US 09.03.01, US 10.01.01 |
+| **Related User Story** | US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04,01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester adds a task to their list of tasks |
 | **Trigger** | Requester chooses to add a task with their account | 
@@ -41,8 +41,10 @@
 |                | 6. (Optional) User adds a geo location to the task |
 | **Exceptions** | Upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation |
 | **Qualities** |To be implemented.|
-| **Constraints** | 2. Task name is required |
-|                 | 4. Brief description of the task is required
+| **Constraints** | 2a. Task name is required 
+|                 | 2b. Task name must be at least within 30 characters in length (maximum length subject to change)
+|                 | 4a. Brief description of the task is required
+|                 | 4b. Task description must be at least within 300 characters in length (maximum length subject to change)
 |                 | 5. Photo size under 65536 bytes in size |
 | **Includes** |  |
 | **Extends** |  |
@@ -73,7 +75,7 @@
 #### EditRequestedTask
 | **Use Case 3** | EditRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.02.01, US 01.03.01, US 01.04.01, US 09.01.01, US 09.03.01, US 10.01.01 |
+| **Related User Story** | US 01.01.01, US 01.01.02, US 01.01.03, US 01.02.01, US 01.03.01, US 01.04.01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester edits an existing task from their set of requested tasks |
 | **Trigger** | Requester chooses to edit a task from their set of requested tasks | 
@@ -91,8 +93,10 @@
 | **Exceptions** | During editing, upon Constraint violation, System informs the User of the violation and prompts the User to correct the violation before changes can be saved |
 | **Qualities** |To be implemented.|
 | **Constraints** | 1. User must have at least one existing task to choose |
-|                 | 4a. Task name is required, changes cannot be saved if there is no task name |
-|                 | 4b. Brief description of the task is required, changes cannot be saved if there is no description
+|                 | 4a. Task name is required, changes cannot be saved if there is no task name 
+|                 | 4b. Task name must be at least within 30 characters in length (maximum length subject to change)
+|                 | 4c. Brief description of the task is required, changes cannot be saved if there is no description
+|                 | 4d. Task description must be at least within 300 characters in length (maximum length subject to change)
 |                 | 4aa. Photo must be of size 65536 bytes or below |
 | **Includes** |  |
 | **Extends** |  |
@@ -103,7 +107,7 @@
 #### ViewTask
 | **Use Case 4** | ViewTask |
 |:--- | :--- |
-| **Related User Story** | US 05.05.01, US 02.01.01, US 02.02.01, US 01.XX.XX, US 09.02.01, US 10.02.01 |
+| **Related User Story** | US 02.01.01, US 02.02.01, US 01.XX.XX, US 05.05.01, US 09.02.01, US 10.02.01 |
 | **Participating Actors** | User (Requester/Provider) |
 | **Goal** | User views all the details associated with the chosen task in their set of tasks |
 | **Trigger** | Requester/Provider chooses a pre-existing task to view all of its associated details | 
