@@ -397,8 +397,8 @@
 | :--- | :--- |
 | **Related User Story** | US 07.01.01, US 07.02.01 |
 | **Participating Actors** | User (Requester) |
-| **Goal** | Requester sets a task with a status of either done, when its completed, or requested, when its not completed |
-| **Trigger** | Requester selects the status of the task to 'done' or 'requested' | 
+| **Goal** | Requester sets a task with a status assigned to either done, when its completed, or requested, when it's not completed |
+| **Trigger** | Requester selects the status of the task to 'done' or 'requested' from 'assigned' | 
 | **Precondition** | 1. User (Requester) has an account/profile and is logged in 
 |		   | 2. User (Requester) has a pre-existing task or tasks created
 |                  | 3. User (Requester) has requested tasks with the status assigned |
@@ -411,7 +411,7 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | Wow factor |
 | **Notes** |  |
 | **Open Issues** |  |
 
