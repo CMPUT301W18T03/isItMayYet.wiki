@@ -28,7 +28,6 @@
 #### AddRequestedTask
 | **Use Case 1** | AddRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester adds a task to their list of tasks |
 | **Trigger** | Requester chooses to add a task with their account | 
@@ -51,14 +50,13 @@
 |                 | 5. Photo size under 65536 bytes in size |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewRequestedTasks
 | **Use Case 2** | ViewRequestedTasks |
 |:--- | :--- |
-| **Related User Story** | US 01.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester views their list of tasks and their current status |
 | **Trigger** | Requester chooses to view their list of tasks | 
@@ -71,14 +69,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 05.04.01, US 06.01.01, US 06.02.01 |
+| **Related Artifacts** | US 01.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### EditRequestedTask
 | **Use Case 3** | EditRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester edits an existing task from their set of requested tasks |
 | **Trigger** | Requester chooses to edit a task from their set of requested tasks with status requested| 
@@ -105,14 +102,13 @@
 |                 | 4aa. Photo must be of size 65536 bytes or below |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewTask
 | **Use Case 4** | ViewTask |
 |:--- | :--- |
-| **Related User Story** | US 02.01.01, US 05.05.01, US 09.02.01, US 10.02.01 |
 | **Participating Actors** | User (Requester/Provider) |
 | **Goal** | User views all the details associated with the chosen task in their set of tasks |
 | **Trigger** | Requester/Provider chooses a pre-existing task to view all of its associated details | 
@@ -126,14 +122,13 @@
 | **Constraints** | 1. User must have at least one pre-existing task to choose |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 02.01.01, US 05.05.01, US 09.02.01, US 10.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### DeleteRequestedTask
 | **Use Case 5** | DeleteRequestedTask |
 | :--- | :--- |
-| **Related User Story** | US 01.04.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Task requested is deleted |
 | **Trigger** | User chooses to a chosen task they are requesting | 
@@ -150,14 +145,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 01.04.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### AddUserProfile
 | **Use Case 6** | AddUserProfile |
 |:--- | :--- |
-| **Related User Story** | US 03.01.01, US 03.01.02, US 03.01.03 |
 | **Participating Actors** | User |
 | **Goal** | New profile is made for a new User including a unique username and their contact information |
 | **Trigger** | User chooses to make a new profile | 
@@ -175,14 +169,13 @@
 |                 | 3. Contact information cannot be left empty |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 03.01.01, US 03.01.02, US 03.01.03 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### EditUserProfile
 | **Use Case 7** | EditUserProfile |
 |:--- | :--- |
-| **Related User Story** | US 03.02.01 |
 | **Participating Actors** | User |
 | **Goal** | User is able to change the contact information associated with their profile |
 | **Trigger** | User chooses to update the contact information in their profile | 
@@ -198,14 +191,13 @@
 | **Constraints** | 2. Contact information cannot be left empty |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 03.01.01, US 03.01.02, US 03.01.03 |
+| **Related Artifacts** | US 03.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewUserProfile
 | **Use Case 8** | ViewUserProfile |
 |:--- | :--- |
-| **Related User Story** | US 03.03.01, Wow Factor |
 | **Participating Actors** | User |
 | **Goal** | User is able to view the contact information and rating associated with a profile/username |
 | **Trigger** | User chooses to view the information of a chosen profile | 
@@ -219,14 +211,13 @@
 | **Constraints** | 1. The profile to be viewed by the User must exist |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 03.03.01, Wow Factor |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### SearchRequestedTask
 | **Use Case 9** | SearchRequestedTask |
 |:--- | :--- |
-| **Related User Story** | US 04.01.01, US 04.02.01 |
 | **Participating Actors** | User (Provider) |
 | **Goal** | Provider is able to search for tasks with the status requested or bidded wherein the provided keywords are present within the task's description |
 | **Trigger** | Provider chooses to search tasks | 
@@ -240,14 +231,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 05.02.01 |
+| **Related Artifacts** | US 04.01.01, US 04.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### BidOnTask
 | **Use Case 10** | BidOnTask |
 |:--- | :--- |
-| **Related User Story** | US 05.01.01, US 05.03.01 |
 | **Participating Actors** | User (Provider), User (Requester) |
 | **Goal** | Provider is able to bid on tasks with the status requested or bidded with the monetary amount they provide |
 | **Trigger** | Provider chooses a task to bid on | 
@@ -264,14 +254,13 @@
 | **Constraints** | 1. Task must be of requested or bidded status |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 05.01.01, US 05.03.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewTasksToProvide
 | **Use Case 11** | ViewTasksToProvide |
 |:--- | :--- |
-| **Related User Story** | US 05.02.01 |
 | **Participating Actors** | User (Provider) |
 | **Goal** | Provider is able to view a list of requested/bidded tasks wherein the User made bids |
 | **Trigger** | Provider chooses to view the tasks where they have made bids | 
@@ -285,14 +274,13 @@
 | **Constraints** | 1. Provider must have pre-existing bids |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 04.01.01, US 04.02.01 |
+| **Related Artifacts** | US 05.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewBiddedTasks
 | **Use Case 12** | ViewBiddedTasks |
 |:--- | :--- |
-| **Related User Story** | US 05.04.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | User (Requester) is able to view a list of their tasks which have been bidded on and have the bidded status |
 | **Trigger** | User chooses to view the tasks they have requested and are currently with the status of bidded | 
@@ -306,14 +294,13 @@
 | **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 01.02.01 |
+| **Related Artifacts** | US 05.04.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### AcceptBid
 | **Use Case 13** | AcceptBid |
 |:--- | :--- |
-| **Related User Story** | US 05.06.01 |
 | **Participating Actors** | User (Requester), User (Provider) |
 | **Goal** | User (Requester) accepts the bid and assigns the task to the Provider |
 | **Trigger** | User chooses a bid and accepts the bid | 
@@ -327,14 +314,13 @@
 | **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 05.06.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### DeclineBid
 | **Use Case 14** | DeclineBid |
 |:--- | :--- |
-| **Related User Story** | US 05.07.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | User (Requester) declines a bid and removes it from the bids on the requested task |
 | **Trigger** | User chooses a bid and declines the bid | 
@@ -348,14 +334,13 @@
 | **Constraints** | 1. Requester must have pre-existing requested tasks with bids |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 05.07.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ProviderViewAssignedTasks
 | **Use Case 15** | ProviderViewAssignedTasks |
 | :--- | :--- |
-| **Related User Story** | US 06.01.01 |
 | **Participating Actors** | User (Provider) |
 | **Goal** | Provider views a list of tasks assigned with details including accepted bid |
 | **Trigger** | Provider chooses to view the list of tasks | 
@@ -368,14 +353,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 01.02.01 |
+| **Related Artifacts** | US 06.01.01 |
 | **Notes** | Possible application of a sort to show priority of either requested tasks or tasks to be provided |
 | **Open Issues** |  |
 
 #### RequesterViewAssignedTasks
 | **Use Case 16** | RequesterViewAssignedTasks |
 | :--- | :--- |
-| **Related User Story** | US 06.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester views a list of tasks assigned with details including accepted bid and status |
 | **Trigger** | Requester chooses to view the list of tasks | 
@@ -388,14 +372,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 01.02.01 |
+| **Related Artifacts** | US 06.02.01 |
 | **Notes** | Possible application of a sort to show priority of either requested tasks or tasks to be provided |
 | **Open Issues** |  |
 
 #### SetTaskStatus
 | **Use Case 17** | SetTaskStatus |
 | :--- | :--- |
-| **Related User Story** | US 07.01.01, US 07.02.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | Requester sets a task with a status assigned to either done, when its completed, or requested, when it's not completed |
 | **Trigger** | Requester selects the status of the task to 'done' or 'requested' from 'assigned' | 
@@ -411,14 +394,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | Wow factor |
+| **Related Artifacts** | US 07.01.01, US 07.02.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### SynchronizeTask
 | **Use Case 18** | SynchronizeTask |
 | :--- | :--- |
-| **Related User Story** | US 08.01.01 |
 | **Participating Actors** | User (Requester) |
 | **Goal** | All tasks that were added within the application while it is offline will update information within the databases. |
 | **Trigger** | Application gains internet access from being offline | 
@@ -433,14 +415,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 08.01.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### ViewMappedTasks
 | **Use Case 19** | ViewMappedTasks |
 | :--- | :--- |
-| **Related User Story** | US 10.03.01 |
 | **Participating Actors** | User |
 | **Goal** | Mapped tasks (of status requested or bidded) are displayed to the User within a 5 km radius |
 | **Trigger** | User chooses to view a map of tasks with locations and with the status of requested or bidded | 
@@ -454,14 +435,13 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** |  |
+| **Related Artifacts** | US 10.03.01 |
 | **Notes** |  |
 | **Open Issues** |  |
 
 #### RateProvider
 | **Use Case 20** | RateProvider |
 | :--- | :--- |
-| **Related User Story** | Wow Factor |
 | **Participating Actors** | User (Requester), User (Provider) |
 | **Goal** | Requester rates a Provider's service upon completing a task |
 | **Trigger** | Upon updating a task to the status done, the user will be prompted to rate the Provider's service | 
@@ -478,6 +458,6 @@
 | **Constraints** |  |
 | **Includes** |  |
 | **Extends** |  |
-| **Related Artifacts** | US 07.01.01 |
+| **Related Artifacts** | Wow Factor |
 | **Notes** |  |
 | **Open Issues** |  |
