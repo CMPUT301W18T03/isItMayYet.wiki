@@ -5,6 +5,7 @@ The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/
 * Nikita Storyboard View 5
 * Jonah Storyboard View 6
 * Kiefer Storyboard View 1, 1.1
+* John Storyboard View 4
 ***
 ## Weekly Tasks:
 * _**Addressing Feedback:**_
