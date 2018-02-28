@@ -3,13 +3,13 @@
 The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/d/19XMNVMgyel9gqJ3EECY3mtiRcf3R8pBLXvVTM16fj8M/edit#gid=0)
 ***
 ## Weekly Tasks:
-Addressing Feedback:
+* **Addressing Feedback:**
 Address any TA feedback on the previous project part.
 
 * **Code Base of Prototype:**
 Your system will be demonstrated in the lab and its source code will be inspected. The code should conform to some consistent coding convention. At this point, your prototype should be implemented to provide something tangible to the user, supporting about half the requirements. Deliver the source code to your source repository.
 
-The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
+* The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
 
 * **Code Documentation:**
 For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least). Deliver the generated Javadoc documentation to your source repository.
