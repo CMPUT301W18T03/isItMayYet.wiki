@@ -1,6 +1,8 @@
 # **Project Tentative Outline**
 
 The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/d/19XMNVMgyel9gqJ3EECY3mtiRcf3R8pBLXvVTM16fj8M/edit#gid=0)
+
+* Nikita Storyboard View 5.
 ***
 ## Weekly Tasks:
 * _**Addressing Feedback:**_
