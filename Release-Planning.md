@@ -7,6 +7,7 @@ The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/
 * Kiefer Storyboard View 1, 1.1
 * John Storyboard View 4
 * Luis Storyboard View 2, 2.2
+* Henry Storyboard View 3.
 ***
 ## Weekly Tasks:
 * _**Addressing Feedback:**_
