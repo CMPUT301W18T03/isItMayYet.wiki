@@ -9,6 +9,11 @@ The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/
 * Luis Storyboard View 2, 2.2
 * Henry Storyboard View 3.
 ***
+## Part 4 Presentation:
+ room 2-49 in CSC for Wednesday, March 21, 2018 @ 4 pm.
+
+***
+
 ## Weekly Tasks:
 * _**Addressing Feedback:**_
 Address any TA feedback on the previous project part.
