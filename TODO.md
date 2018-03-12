@@ -7,3 +7,6 @@
 * 2. UML constructors, implicit functions
 * Art: icon, theme, logo
 * Create individual view and there corresponding java classes. Using the Task Passer
+* Create and implement the app theme, art and logo. (Make sure its in the doc folder)
+* Create and implement the overall task class.
+* Implement elastic search with offline capability.
