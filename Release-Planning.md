@@ -10,7 +10,7 @@ The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/
 * Henry Storyboard View 3.
 ***
 ## Part 4 Presentation:
- room 2-49 in CSC for Wednesday, March 21, 2018 @ 4 pm.
+ Wednesday, March 21 @ 3 pm (CSC 2-49).
 
 ***
 
