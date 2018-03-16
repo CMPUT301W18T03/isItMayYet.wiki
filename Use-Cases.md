@@ -19,6 +19,7 @@
 18. [SynchronizeTask](Use-Cases#synchronizetask)
 19. [ViewMappedTasks](Use-Cases#viewmappedtasks)
 20. [RateProvider](Use-Cases#rateprovider)
+21. [ImageCollage](Use-Cases#imagecollage)
 
 
 
@@ -453,6 +454,29 @@
 |                | 2. Requester confirms task completion by changing the task status from assigned to done
 |                | 3. System prompts the Requester to rate the Provider's service
 |                | 4. System saves the Requester's rating to the Provider's profile |
+| **Exceptions** |  |
+| **Qualities** | To be implemented. |
+| **Constraints** |  |
+| **Includes** |  |
+| **Extends** |  |
+| **Related Artifacts** | Wow Factor |
+| **Notes** |  |
+| **Open Issues** |  |
+
+#### ImageCollage
+| **Use Case 21** | ImageCollage |
+| :--- | :--- |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester's photos on requested task is displayed as a collage |
+| **Trigger** | A requested task has more than one photo | 
+| **Precondition** | 1. Requester has pre-existing requested task
+|                  | 2. Requester has uploaded photos to the requested task
+|                  | 3. User must have an account/username and must be logged in |
+| **Postcondition** | Upon success, system saves the rating to the Provider's profile |
+| **Basic Flow** | 1. Requester creates a task request
+|                | 2. Requester uploads photos for the task
+|                | 3. Requester saves the task request
+|                | 4. System displays multiple photos for the task as a collage |
 | **Exceptions** |  |
 | **Qualities** | To be implemented. |
 | **Constraints** |  |
