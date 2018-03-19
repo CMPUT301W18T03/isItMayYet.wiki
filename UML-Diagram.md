@@ -8,6 +8,6 @@ This is the updated UML diagram that addresses the TA's feedback. This contains 
 ![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/ClassDiagram01.png)
 ***
 This contains the view:
-
+![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/ViewDiagram01.png)
 ***
 ![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/UMLClassDiagram.png)
