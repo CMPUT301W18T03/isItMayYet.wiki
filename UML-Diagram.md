@@ -4,7 +4,7 @@
 * Edit: Cardinality. Due to the complexity of our UML diagram editor, and for the sake of readability, cardinality was not included, however, most relationships between user and tasks/bids, etc are 1 to many. One user can have many tasks or bids, etc... 
 
 ***
-This is the updated UML diagram that addresses the TA's feedback. It includes the classes.
+This is the updated UML diagram that addresses the TA's feedback. This contains the java classes:
 ![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/ClassDiagram01.png)
 ***
 This contains the view:
