@@ -1,5 +1,6 @@
 ### References
 * No informational references available yet.
+* Android Studio Documentation.
 
 ### Similar Apps
 * [FreeLancer](https://www.freelancer.com/)
