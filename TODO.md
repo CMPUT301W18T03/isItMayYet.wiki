@@ -1,5 +1,6 @@
-# The TODO for Monday March the 19
+# The TODO for Monday April the 9
 
+# Further TODO items exist in 'issues' of github.
 ***
 
 * Addressing Feedback
@@ -11,4 +12,7 @@
 * Create and implement the overall task class.
 * Implement elastic search with offline capability.
 * Allow user to import PNG into a Task.
-* Allow user to select a Geolocation into a Task.
+
+
+* Finish Elasticsearch methods
+* Complete the app! WOO
