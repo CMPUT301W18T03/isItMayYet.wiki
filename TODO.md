@@ -11,3 +11,4 @@
 * Create and implement the overall task class.
 * Implement elastic search with offline capability.
 * Allow user to import PNG into a Task.
+* Allow user to select a Geolocation into a Task.
