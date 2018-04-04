@@ -1,7 +1,6 @@
 # The UML Diagram
 
-* Edit: Where 'Tasks' is the main view, and 'Task' is part of the collection. Collection class fetches/stores the relevant data, collection referring to a table/collection in a database.
-* Edit: Cardinality. Due to the complexity of our UML diagram editor, and for the sake of readability, cardinality was not included, however, most relationships between user and tasks/bids, etc are 1 to many. One user can have many tasks or bids, etc... 
+UML will be updated again to reflect the current code before April 9th
 
 ***
 This is the updated UML diagram that addresses the TA's feedback. This contains the java classes:
