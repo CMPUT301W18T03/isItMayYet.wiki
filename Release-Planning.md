@@ -15,25 +15,43 @@ The link to the tentative schedule [here.](https://docs.google.com/spreadsheets/
 ***
 
 ## Weekly Tasks:
-* _**Addressing Feedback:**_
+### Addressing feedback:
 Address any TA feedback on the previous project part.
 
-* _**Code Base of Prototype:**_
-Your system will be demonstrated in the lab and its source code will be inspected. The code should conform to some consistent coding convention. At this point, your prototype should be implemented to provide something tangible to the user, supporting about half the requirements. Deliver the source code to your source repository.
+### Code Base of Prototype:
+Your final system release will be demonstrated in the lab to evaluate the usability of its user interface and the degree to which its functionality fulfills the user's needs. The source code will be inspected. The code should conform to some consistent coding convention. Deliver the updated source code to your source repository. The code base must match the UML. The code base must match the other artifacts of the project.
 
-* The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
+### Code Documentation:
+For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least). Deliver the updated generated Javadoc documentation to your source repository.
 
-* _**Code Documentation:**_
-For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least). Deliver the generated Javadoc documentation to your source repository.
+### Test Cases:
+Provide unit tests for your model classes. Provide intent tests for all the use cases you support. The tests should now generally pass. Deliver the updated test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-* _**Test Cases:**_
-Provide unit tests for your model classes. Provide intent tests for the use cases you support. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
+### Requirements Specification:
+Provide the updated textual use cases and user stories for the application.
 
-* _**Object-Oriented Design:**_
-Update your object-oriented design using a UML class diagram (or diagrams), including detail on key attributes and methods. Include notes on the use of design patterns among the classes. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools and embedded as image(s) in your team wiki. The diagram(s) will likely evolve.
+### Object-Oriented Design:
+Update the structure of your object-oriented design using a UML class diagram (or diagrams), including detail on key attributes and methods. Include notes on the use of design patterns among the classes. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using computer tools and embedded as image(s) in your team wiki.
 
-* _**Release Planning:**_
-Plan the major use cases and user stories that need to be done for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. It should be clear from the plan the progress towards satisfying all the specified requirements.
+### Release Planning:
+Your team's release plans will be inspected. It should be clear from the plans the coverage toward satisfying all the specified requirements, the status of your project, and the work done by the team. Note any work that was not done, which would be planned for the "future".
 
-* _**Reuse Statement:**_
+### Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
+
+### Demo Presentation: Provide an engaging demo. Make sure your demo presentation is live, not a playback of a recording.
+
+### Promotional Video:
+Upload a video demo of your application to youtube or another video sharing site and embed or link to it from the front page of your wiki. This video is meant to promote your application and highlight the key features (in under 5 minutes maximum).
+The evaluation of this project part will also include a component called "relative quality". This is used to differentiate projects that meet the minimum from projects that go "the extra mile".
+
+### Restrictions
+Use Java, with Android, and Elasticsearch.
+
+### Submission Procedure
+Use wiki and your source repository.
+
+Please make sure your repository has the right version of code by the deadline. The TA will try to build your program from the submitted code. The TA may contact you if there are build issues.
+
+During your team's assigned lab section in the week of the due date (or possibly at a mutually arranged time), you must demo your final prototype to your TA mentor. All team members have to attend the demo. This demo should be "prepared", so there is a logical flow in what is presented (following a story about what a user would naturally do, not just enumerating assorted features). The instructor will also be present.
+
