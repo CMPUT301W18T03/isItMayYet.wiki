@@ -1,3 +1,5 @@
+Below are similar apps and places referenced when writing our code.
+
 ### References
 * Online connectivity check is based off of: https://stackoverflow.com/questions/1560788/how-to-check-internet-access-on-android-inetaddress-never-times-out
 * Android Studio Documentation.
