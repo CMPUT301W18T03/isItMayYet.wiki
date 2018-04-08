@@ -11,7 +11,6 @@
 * Create and implement the app theme, art and logo. (Make sure its in the doc folder)
 * Create and implement the overall task class.
 * Implement elastic search with offline capability.
-* Allow user to import PNG into a Task.
 
 
 * Finish Elasticsearch methods
