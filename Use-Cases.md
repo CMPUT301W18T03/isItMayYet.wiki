@@ -485,3 +485,27 @@
 | **Related Artifacts** | Wow Factor |
 | **Notes** |  |
 | **Open Issues** |  |
+
+#### SearchMap
+| **Use Case 21** | SearchMap |
+| :--- | :--- |
+| **Participating Actors** | User (Requester) |
+| **Goal** | Requester's types in city to be found anywhere in the world to add a task |
+| **Trigger** | Addition of location field when adding a task | 
+| **Precondition** | 1. Requester has entered the task creation
+|                  | 2. Requester has allowed proper permissions
+|                  | 3. User must have an account/username and must be logged in |
+|                  | 4. User has location service active on their device |
+| **Postcondition** | Upon entered location, map zooms to specified location |
+| **Basic Flow** | 1. Requester creates a task |
+|                | 2. Requester activates and accepts geolocation permissions |
+|                | 3. Requester types in desired location(city), hits the search button |
+|                | 4. System zooms to the desired location |
+| **Exceptions** |  |
+| **Qualities** | Doesn't crash if not found or spelling mistake. |
+| **Constraints** | Only cities are working, not business and addresses. |
+| **Includes** |  |
+| **Extends** | Google API for maps |
+| **Related Artifacts** | Wow Factor |
+| **Notes** |  |
+| **Open Issues** |  |
