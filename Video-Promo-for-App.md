@@ -1,0 +1,1 @@
+* This is the video promo link [here](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/videos/CMPUT301W18T03_AD02.mp4).
