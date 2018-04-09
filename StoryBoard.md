@@ -10,7 +10,7 @@
 Subsequently the user can also press the physical android back button.
 ***
 ** This is the new one
-
+![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/updatedStoryboard.png)
 ***
 ** This is the Old One
 ![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/Storyboard.png)
