@@ -1,6 +1,12 @@
 # The UML Diagram
 
 UML will be updated again to reflect the current code before April 9th
+* Edit: the most current UML is uploaded and is the first one seen.
+***
+Most current:
+*Edit to see a better version click [here](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/ClassUML.png), and download the image.
+![](https://github.com/CMPUT301W18T03/isItMayYet/blob/master/doc/images/ClassUML.png)
+
 
 ***
 This is the updated UML diagram that addresses the TA's feedback. This contains the java classes:
